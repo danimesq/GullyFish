@@ -80,6 +80,60 @@ Para cada cruzamento, manter:
 
 Uma planilha por família e uma ficha por cruzamento ajudam a impedir que descendentes de origem incerta sejam incorporados à linhagem experimental.
 
+## 🌉 Hipótese das espécies-ponte: revisão técnica
+
+A ideia de usar espécies intermediárias pode ser formalizada como um grafo dirigido de compatibilidade. Porém, uma aresta só conta como caminho de introgressão quando há transmissão demonstrada de DNA nuclear e descendência reprodutivamente viável. Uma interação espermatozoide–óvulo que apenas ativa ginogênese não satisfaz esse critério.
+
+### O que a literatura permite dizer
+
+| Táxon ou par | Evidência relevante | Interpretação correta |
+|---|---|---|
+| *P. reticulata* ↔ *P. wingei* | Híbridos F1 e F2 produzidos/estudados em laboratório | Compatibilidade conhecida no ramo próximo ao Guppy; não demonstra compatibilidade com Mollienesia |
+| *P. orri* / *P. salvatoris* / *P. mexicana* | Estudos multilocus colocam os nomes em um complexo taxonômico próximo; não há monofilia recíproca clara de *P. orri* e *P. salvatoris* | Candidatos para mapear diversidade dentro do ramo Molly; não são ponte para Guppy |
+| *P. velifera* × *P. sphenops* | Hibridização experimental; muitos híbridos relatados como inférteis | Compatibilidade inicial não equivale a introgressão sustentável |
+| *P. mexicana* × *P. latipinna* | Origem híbrida de *P. formosa* e evidência de introgressão histórica; preprint de 2026 relata híbridos experimentais majoritariamente sexuais e férteis | Evidência importante dentro do grupo Molly; o preprint deve continuar identificado como não revisado por pares |
+| *P. formosa* × machos heteroespecíficos | Ginogênese; esperma pode ativar desenvolvimento com exclusão usual do genoma paterno | Compatibilidade de ativação não é transmissão normal do genoma do macho |
+| *P. reticulata* → *P. formosa* | Literatura sobre ginogênese compila o Guppy entre os doadores de esperma capazes de desencadear desenvolvimento | Não usar como prova de descendente com DNA nuclear Guppy |
+
+### Requisitos para chamar uma espécie de ponte genética
+
+1. **Identidade taxonômica:** a espécie e a população precisam estar identificadas; nomes comerciais como “Molly” não bastam.
+2. **Direção do cruzamento:** macho A × fêmea B e macho B × fêmea A são hipóteses separadas.
+3. **Hibridização nuclear:** marcadores nucleares diagnósticos precisam confirmar contribuição dos dois parentais. DNA mitocondrial isolado informa principalmente a linhagem materna e não comprova sozinho um híbrido nuclear.
+4. **Fertilidade:** a descendência precisa produzir gametas funcionais e descendentes; gonopódio ou aparência intermediária não provam fertilidade.
+5. **Introgressão:** a ancestralidade do doador precisa aparecer nos descendentes de retrocruzamento, de preferência em múltiplos loci nucleares.
+6. **Persistência:** a rota precisa continuar em mais de uma geração sem depender de uma interação ginogenética que exclua o genoma do doador.
+
+### Níveis de evidência para arestas no mapa
+
+- **P — parentesco filogenético:** relação inferida por filogenia; não indica cruzabilidade.
+- **C — comportamento:** cortejo ou cópula observados; fertilização ainda não demonstrada.
+- **A — ativação gamética:** espermatozoide desencadeia desenvolvimento, mas o genoma paterno é excluído na reprodução normal.
+- **H — híbrido confirmado:** descendente com contribuição nuclear dos dois parentais.
+- **V — viabilidade:** descendente sobrevive até estágio definido; isso não prova fertilidade.
+- **F — fertilidade demonstrada:** híbrido produz descendentes em cruzamento controlado.
+- **I — introgressão demonstrada:** alelos/segmentos nucleares de uma linhagem são detectados em gerações posteriores.
+- **S — persistência:** linhagem mantém reprodução própria por gerações documentadas.
+
+Não converter automaticamente P em H, A em H, H em F, nem F em S.
+
+### Nota sobre o preprint de 2026
+
+O manuscrito *Ancestral gene flow shaped the singular origin of the Amazon molly* descreve cruzamentos experimentais entre *P. mexicana* e *P. latipinna*, com híbridos e retrocruzamentos majoritariamente viáveis e sexuais, além de sinais históricos de introgressão. O registro no PMC identifica o texto como preprint ainda não revisado por pares. É uma pista relevante e atual, mas deve ser citado com essa qualificação até existir publicação revisada ou replicação independente.
+
+### Desenho de validação e qualidade dos dados
+
+- Manter cada direção de cruzamento, população e família em registros separados.
+- Definir antes do estudo o que contará como sucesso: nascimento, sobrevivência, maturidade, fertilidade ou introgressão são endpoints diferentes.
+- Usar controles de parentagem e histórico sexual conhecido; fêmeas de poecilídeos podem armazenar esperma.
+- Tratar família/ninhada e casal como unidades de replicação; muitos irmãos da mesma ninhada não equivalem a muitas repetições independentes.
+- Não misturar indivíduos de tanques ou linhagens com pedigree incerto.
+- Se zero sucessos ocorrerem em n tentativas realmente independentes, uma aproximação conhecida como regra de três sugere que o limite superior de 95% para a taxa de sucesso ainda pode ser perto de 3/n. Zero sucessos em amostra pequena não demonstra impossibilidade biológica.
+- Para conclusões genéticas, priorizar colaboração com laboratório capaz de fazer genotipagem nuclear; ploidia e citogenética podem ser úteis quando houver suspeita de poliploidia ou alterações meióticas.
+- Registrar resultados negativos, perdas, deformidades e intercorrências; publicar somente cruzamentos bem-sucedidos gera viés de sobrevivência.
+
+Nenhuma hipótese de ponte justifica expor peixes a cruzamentos repetidos, condições inadequadas ou gestação de risco. Identificação correta, capacidade real de alojamento, quarentena, biossegurança e bem-estar precedem qualquer objetivo de linhagem.
+
 ## 📚 Bibliografia de referência
 
 1. Emeraldking Aquatics. [Interesting offspring](https://www.emeraldking-aquatics.com/interesting-offspring).
@@ -91,3 +145,13 @@ Uma planilha por família e uma ficha por cruzamento ajudam a impedir que descen
 7. Orr (1997). [Haldane's Rule](https://www.annualreviews.org/content/journals/10.1146/annurev.ecolsys.28.1.195).
 8. [100 years of Haldane's rule (2022)](https://onlinelibrary.wiley.com/doi/10.1111/jeb.14112).
 9. OATA. [Care standards for guppies and mollies](https://ornamentalfish.org/what-we-do/advice-information/care-sheets/caresheets-tropical-freshwater-fish/how-to-look-after-guppies-and-mollies/).
+10. [Phylogeny and biogeography of *Poecilia* (2016)](https://pubmed.ncbi.nlm.nih.gov/27129899/).
+11. Vila-Pouca et al. (2022). [The effect of experimental hybridization on cognition and brain anatomy](https://onlinelibrary.wiley.com/doi/10.1111/evo.14644).
+12. [Assessing Species Boundaries in the *Poecilia sphenops* Species Complex](https://pmc.ncbi.nlm.nih.gov/articles/4388586/).
+13. George & Pandian (1997). [Interspecific hybridization in poeciliids](https://pubmed.ncbi.nlm.nih.gov/9357168/).
+14. Kittell et al. (2017). [Wild-caught Hybrids Between Sailfin and Shortfin Mollies](https://hidrobiologica.izt.uam.mx/index.php/revHidro/article/view/1058).
+15. Janko et al. (2023). [Sperm-dependent asexual species and their role in ecology and evolution](https://pmc.ncbi.nlm.nih.gov/articles/PMC10534198/).
+16. [Sperm specificity and potential paternal effects in gynogenesis in the Amazon Molly](https://pmc.ncbi.nlm.nih.gov/articles/PMC10629382/).
+17. Lampert & Schartl (2008). [The origin and evolution of a unisexual hybrid: *Poecilia formosa*](https://pmc.ncbi.nlm.nih.gov/articles/PMC2606734/).
+18. Berbel-Filho et al. (2026, preprint; not peer-reviewed). [Ancestral gene flow shaped the singular origin of the Amazon molly](https://pmc.ncbi.nlm.nih.gov/articles/PMC13345241/).
+19. Scherer et al. (2026). [Paternal effects without paternity?](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0328962).
