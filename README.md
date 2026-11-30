@@ -11,6 +11,7 @@ O nome do repositório também brinca com *Gully*: macho Guppy × fêmea Guppy. 
 - [Água, alimentação e bem-estar](docs/03-agua-e-manejo.md)
 - [Roteiro genético: F1, F2, BC1, F3 e gerações posteriores](docs/04-roteiro-geracional.md)
 - [Registro de hipóteses, riscos e critérios de evidência](docs/05-hipoteses-e-validacao.md)
+- [Hipótese das espécies-ponte: filogenia, compatibilidade e fluxo gênico](docs/06-hipotese-especies-ponte.md)
 
 ## 🧭 Princípios do projeto
 
@@ -19,6 +20,7 @@ O nome do repositório também brinca com *Gully*: macho Guppy × fêmea Guppy. 
 3. Priorizar saúde, fertilidade, diversidade genética e bem-estar dos peixes.
 4. Não atribuir à água a capacidade de corrigir incompatibilidades genéticas.
 5. Não declarar uma linhagem estabilizada sem várias gerações documentadas de reprodução entre híbridos.
+6. Distinguir ativação de óvulos, hibridização, fertilidade híbrida e introgressão nuclear.
 
 ## 🔎 Terminologia
 
