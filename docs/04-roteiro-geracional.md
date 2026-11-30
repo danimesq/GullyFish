@@ -125,11 +125,18 @@ Uma linhagem pode continuar segregando características e perder fertilidade mes
 
 A resposta do Google IA propôs cinco frentes. O GullyFish preserva as ideias como hipóteses de pesquisa, não como fatos estabelecidos.
 
-### 1. Espécies-ponte
+### 1. Espécies-ponte: separar parentesco, ativação e fluxo gênico
 
-A proposta citou *Poecilia salvatoris*, *P. orri* e Endler (*P. wingei*) como possíveis intermediários.
+A proposta do Google deve ser tratada como hipótese de rede de compatibilidade, mas os candidatos não ocupam a mesma posição biológica. Uma filogenia molecular de *Poecilia* recupera dois grandes agrupamentos: um que inclui *Acanthophacelus* e *Micropoecilia* (onde está o Guppy) e outro que inclui, entre outros, *Mollienesia* (onde estão as Mollies em sentido estrito). Uma espécie próxima do Guppy ou próxima das Mollies não é automaticamente uma ponte entre os dois grupos.
 
-**Status: hipótese não validada.** Não foi apresentada evidência de que essas espécies sejam pontes genéticas adequadas entre *P. reticulata* e as espécies de Molly escolhidas. Proximidade taxonômica ou aparência não bastam. Antes de qualquer cruzamento, pesquisar filogenia, compatibilidade conhecida, identificação taxonômica e bem-estar. Não assumir que Endler tem “genoma mais plástico” ou que uma espécie reduzirá incompatibilidade cromossômica.
+A evidência nova está organizada em [Hipótese das espécies-ponte](06-hipotese-especies-ponte.md). A leitura essencial é:
+
+- *P. wingei* (Endler) é uma conexão experimentalmente conhecida do lado do Guppy: hibridiza em laboratório com *P. reticulata*, e F1/F2 já foram estudadas. Isso demonstra compatibilidade dentro do ramo próximo ao Guppy, não compatibilidade com Molly.
+- *P. orri* e *P. salvatoris* aparecem dentro ou próximos do complexo de *P. mexicana* em estudos de delimitação de espécies. São candidatos de comparação do lado das Mollies; não são intermediários demonstrados entre Guppy e Molly. A delimitação taxonômica desses nomes permanece incerta.
+- *P. velifera*, *P. petenensis*, *P. mexicana* e *P. orri* têm evidências de hibridização entre grupos de Mollies de nadadeira longa e curta. Isso informa a rede interna de compatibilidade do grupo Molly, mas não preenche a lacuna entre os grandes agrupamentos filogenéticos.
+- *P. formosa* (Amazon Molly) merece atenção especial: é uma linhagem híbrida de origem *P. mexicana* × *P. latipinna*, reproduz-se por ginogênese e pode usar espermatozoides heteroespecíficos para ativar o desenvolvimento. Há literatura que relata machos Guppy como doadores capazes de desencadear esse processo. Na ginogênese normal, porém, o genoma paterno é excluído. Ativar o embrião não significa transmitir alelos do Guppy.
+
+**Conclusão provisória:** existem conexões documentadas dentro do lado Guppy e dentro do lado Molly, além de uma interação gamética interessante entre Guppy e Amazon Molly. Ainda não há rota demonstrada de introgressão nuclear contínua entre *P. reticulata* e uma Molly sexual. Não chamar isso de ponte genética comprovada.
 
 ### 2. Mais famílias e seleção de fundadores
 
